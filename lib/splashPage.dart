@@ -6,11 +6,23 @@ class SplashPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      color: Colors.red,
       title: "Alcool ou gasolina",
+      color: Colors.red,
       home: Scaffold(
-        appBar: AppBar(title: Text("Alcool ou gasolina")),
-        body: Text("Ola Senai"),
+        backgroundColor: Colors.blueGrey,
+        body: Container(
+          // color: Colors.amber, // Aplicação de cor no container para visualização
+          height: MediaQuery.of(context).size.height,
+          width: MediaQuery.of(context).size.width,
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              FlutterLogo(size: 150),
+              Container(height: 50),
+              CircularProgressIndicator(color: Colors.white),
+            ],
+          ),
+        ),
       ),
     );
   }
